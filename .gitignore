@@ -1,0 +1,10 @@
+# Arquivos pessoais e artefatos de compilação
+DIARIO.md
+*.class
+out/
+target/
+build/
+.idea/
+*.iml
+.vscode/
+.env
